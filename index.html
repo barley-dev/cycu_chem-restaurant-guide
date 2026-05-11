@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中原講者接待餐廳指南</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Noto+Serif+TC:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f4ede0;
+    --cream-deep: #ebe2d0;
+    --ink: #1a2520;
+    --ink-soft: #3a4540;
+    --moss: #2d4a3e;
+    --moss-light: #4a6b5d;
+    --citrus: #c87f2c;
+    --citrus-soft: #d99c5a;
+    --rust: #8b4513;
+    --paper: #faf6ec;
+    --line: #c8bfae;
+    --line-soft: #d8d0bf;
+
+    --serif-display: 'Cormorant Garamond', 'Noto Serif TC', serif;
+    --serif-body: 'Noto Serif TC', serif;
+    --sans: 'Inter', -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    line-height: 1.6;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(ellipse at top left, rgba(45, 74, 62, 0.04) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(200, 127, 44, 0.04) 0%, transparent 50%);
+  }
+
+  .masthead {
+    border-bottom: 1px solid var(--line);
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+    background: var(--paper);
+    position: relative;
+  }
+
+  .masthead::before {
+    content: '';
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 12px;
+    bottom: 12px;
+    border: 1px solid var(--line-soft);
+    pointer-events: none;
+  }
+
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--moss);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  .masthead h1 {
+    font-family: var(--serif-display);
+    font-size: clamp(2.4rem, 5vw, 3.8rem);
+    font-weight: 500;
+    line-height: 1.1;
+    color: var(--ink);
+    letter-spacing: -0.01em;
+  }
+
+  .masthead h1 em { font-style: italic; color: var(--moss); }
+
+  .subhead {
+    font-family: var(--serif-body);
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    margin-top: 0.8rem;
+    font-weight: 400;
+  }
+
+  .meta-line {
+    margin-top: 1.5rem;
+    font-size: 0.7rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--moss-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .meta-line span:not(:last-child)::after {
+    content: '·';
+    margin-left: 1rem;
+    color: var(--line);
+  }
+
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+
+  .intro {
+    border-left: 3px solid var(--citrus);
+    padding: 1rem 1.5rem;
+    margin: 2.5rem 0 1.5rem;
+    background: rgba(255, 255, 255, 0.4);
+    font-family: var(--serif-body);
+    font-size: 0.95rem;
+    color: var(--ink-soft);
+    line-height: 1.8;
+  }
+
+  .intro strong { color: var(--moss); }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin: 2rem 0 0.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--line-soft);
+  }
+
+  .filter-label {
+    font-family: var(--sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--moss-light);
+    margin-right: 0.5rem;
+    font-weight: 500;
+  }
+
+  .pill {
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    padding: 0.45rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--paper);
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-weight: 400;
+  }
+
+  .pill:hover { border-color: var(--moss); color: var(--moss); }
+  .pill.active { background: var(--moss); color: var(--cream); border-color: var(--moss); }
+
+  .count-line {
+    margin: 1rem 0 2rem;
+    font-family: var(--serif-body);
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  .count-line span { color: var(--citrus); font-weight: 500; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+  }
+
+  .card {
+    background: var(--paper);
+    border: 1px solid var(--line-soft);
+    padding: 1.75rem 1.5rem 1.5rem;
+    position: relative;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    min-height: 280px;
+  }
+
+  .card:hover {
+    border-color: var(--moss);
+    box-shadow: 0 8px 24px rgba(26, 37, 32, 0.08);
+    transform: translateY(-2px);
+  }
+
+  .card-hidden { display: none; }
+
+  .card-num {
+    position: absolute;
+    top: 1rem;
+    right: 1.25rem;
+    font-family: var(--serif-display);
+    font-style: italic;
+    font-size: 1.4rem;
+    color: var(--line);
+    font-weight: 500;
+  }
+
+  .scenario-tag {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.7rem;
+    border: 1px solid currentColor;
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+
+  .scenario-tag.formal { color: var(--moss); }
+  .scenario-tag.light { color: var(--rust); }
+  .scenario-tag.dinner { color: var(--ink); }
+  .scenario-tag.cafe { color: var(--citrus); }
+
+  .card h3 {
+    font-family: var(--serif-display);
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+    letter-spacing: -0.01em;
+  }
+
+  .cuisine {
+    font-family: var(--serif-body);
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--moss-light);
+    margin-bottom: 1rem;
+    font-weight: 400;
+  }
+
+  .blurb {
+    font-family: var(--serif-body);
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    line-height: 1.7;
+    margin-bottom: 1.2rem;
+    flex-grow: 1;
+  }
+
+  .info-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line-soft);
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+
+  .info-row .item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+  }
+
+  .rating { color: var(--citrus); font-weight: 600; }
+  .rating-count { color: var(--moss-light); font-size: 0.75rem; }
+
+  .hours {
+    margin-top: 0.7rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  .alert {
+    margin-top: 0.7rem;
+    font-family: var(--serif-body);
+    font-size: 0.82rem;
+    color: var(--rust);
+    font-style: italic;
+    padding-left: 0.7rem;
+    border-left: 2px solid var(--citrus-soft);
+  }
+
+  .actions {
+    margin-top: 1rem;
+    display: flex;
+    gap: 0.6rem;
+    align-items: center;
+  }
+
+  .map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    color: var(--moss);
+    text-decoration: none;
+    border-bottom: 1px solid var(--moss-light);
+    padding-bottom: 1px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+  }
+
+  .map-link:hover { color: var(--citrus); border-color: var(--citrus); }
+  .map-link::after { content: '↗'; font-size: 0.85rem; }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 2.5rem 2rem;
+    text-align: center;
+    margin-top: 3rem;
+    background: var(--paper);
+  }
+
+  footer p {
+    font-family: var(--serif-body);
+    font-style: italic;
+    color: var(--ink-soft);
+    font-size: 0.85rem;
+    line-height: 1.7;
+  }
+
+  footer .ornament {
+    font-family: var(--serif-display);
+    color: var(--citrus);
+    margin: 0 0.5rem;
+  }
+
+  .empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem 1rem;
+    font-family: var(--serif-body);
+    font-style: italic;
+    color: var(--ink-soft);
+  }
+
+  .loading {
+    text-align: center;
+    padding: 4rem 1rem;
+    font-family: var(--serif-body);
+    font-style: italic;
+    color: var(--moss-light);
+  }
+
+  .error-box {
+    grid-column: 1 / -1;
+    padding: 2rem;
+    border: 1px solid var(--rust);
+    background: rgba(139, 69, 19, 0.05);
+    font-family: var(--serif-body);
+    color: var(--rust);
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 640px) {
+    .wrap { padding: 1.5rem 1rem; }
+    .masthead { padding: 2rem 1rem 1.5rem; }
+    .grid { grid-template-columns: 1fr; gap: 1rem; }
+    .filters { gap: 0.4rem; }
+    .pill { font-size: 0.78rem; padding: 0.35rem 0.8rem; }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .card { animation: fadeIn 0.5s ease backwards; }
+  .card:nth-child(1) { animation-delay: 0.05s; }
+  .card:nth-child(2) { animation-delay: 0.10s; }
+  .card:nth-child(3) { animation-delay: 0.15s; }
+  .card:nth-child(4) { animation-delay: 0.20s; }
+  .card:nth-child(5) { animation-delay: 0.25s; }
+  .card:nth-child(6) { animation-delay: 0.30s; }
+  .card:nth-child(7) { animation-delay: 0.35s; }
+  .card:nth-child(8) { animation-delay: 0.40s; }
+  .card:nth-child(n+9) { animation-delay: 0.45s; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="eyebrow">A Curated Guide · 中原大學周邊</div>
+  <h1>講者接待 <em>餐廳指南</em></h1>
+  <p class="subhead" id="subhead">給化學系日常接待之用｜情境分類，附 Google Maps 連結</p>
+  <div class="meta-line">
+    <span id="meta-count">— 家店</span>
+    <span>步行 5 分鐘圈</span>
+    <span id="meta-edition">載入中…</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p class="intro" id="intro">
+    載入中⋯
+  </p>
+
+  <div class="filters">
+    <span class="filter-label">情境</span>
+    <button class="pill active" data-filter="scenario" data-value="all">全部</button>
+    <button class="pill" data-filter="scenario" data-value="formal">正式午餐</button>
+    <button class="pill" data-filter="scenario" data-value="light">輕食午餐</button>
+    <button class="pill" data-filter="scenario" data-value="dinner">晚餐／餐酒</button>
+    <button class="pill" data-filter="scenario" data-value="cafe">咖啡續攤</button>
+  </div>
+
+  <div class="filters">
+    <span class="filter-label">料理</span>
+    <button class="pill active" data-filter="cuisine" data-value="all">全部</button>
+    <button class="pill" data-filter="cuisine" data-value="chinese">中式</button>
+    <button class="pill" data-filter="cuisine" data-value="western">西式</button>
+    <button class="pill" data-filter="cuisine" data-value="asian">亞洲</button>
+    <button class="pill" data-filter="cuisine" data-value="veg">蔬食</button>
+    <button class="pill" data-filter="cuisine" data-value="cafe">咖啡</button>
+  </div>
+
+  <p class="count-line">共顯示 <span id="count">—</span> 家</p>
+
+  <section class="grid" id="grid">
+    <div class="loading">載入餐廳資料中⋯</div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    資料整理 <span class="ornament">·</span> <span id="footer-date">—</span>
+    <span class="ornament">·</span> 評分與營業時間取自 Google Maps
+  </p>
+  <p style="margin-top: 0.5rem; font-size: 0.78rem;" id="footer-note">
+    建議用前再次確認當日營業狀況，店家不定期會調整或公休
+  </p>
+</footer>
+
+<script>
+  let restaurants = [];
+  const grid = document.getElementById('grid');
+  const countEl = document.getElementById('count');
+
+  async function loadData() {
+    try {
+      const res = await fetch('data/restaurants.json', { cache: 'no-store' });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = await res.json();
+
+      restaurants = data.restaurants || [];
+
+      // 套用 meta 區塊
+      if (data.meta) {
+        const m = data.meta;
+        if (m.subtitle) document.getElementById('subhead').textContent = m.subtitle;
+        if (m.edition) document.getElementById('meta-edition').textContent = m.edition;
+        if (m.intro) document.getElementById('intro').innerHTML = m.intro;
+        if (m.last_updated) document.getElementById('footer-date').textContent = m.last_updated;
+        if (m.footer_note) document.getElementById('footer-note').textContent = m.footer_note;
+      }
+
+      document.getElementById('meta-count').textContent = `${restaurants.length} 家店`;
+      render();
+    } catch (err) {
+      grid.innerHTML = `
+        <div class="error-box">
+          資料載入失敗：${err.message}<br>
+          <small>請確認 data/restaurants.json 存在且為有效 JSON 格式</small>
+        </div>
+      `;
+      countEl.textContent = '0';
+    }
+  }
+
+  function render() {
+    if (!restaurants.length) {
+      grid.innerHTML = '<div class="empty">尚無資料</div>';
+      countEl.textContent = '0';
+      return;
+    }
+    grid.innerHTML = restaurants.map(r => `
+      <article class="card" data-scenario="${r.scenario}" data-cuisine="${r.cuisineTag}">
+        <span class="card-num">${r.num}</span>
+        <span class="scenario-tag ${r.scenario}">${r.scenarioLabel}</span>
+        <h3>${r.name}</h3>
+        <p class="cuisine">${r.cuisine}</p>
+        <p class="blurb">${r.blurb}</p>
+        ${r.alert ? `<p class="alert">${r.alert}</p>` : ''}
+        <div class="info-row">
+          <span class="item"><span class="rating">★ ${r.rating}</span><span class="rating-count">(${r.ratingCount})</span></span>
+          ${r.reservation !== '—' ? `<span class="item">📞 ${r.reservation}</span>` : ''}
+        </div>
+        <p class="hours">🕐 ${r.hours}</p>
+        <div class="actions">
+          <a class="map-link" href="${r.mapUrl}" target="_blank" rel="noopener">在 Google Maps 開啟</a>
+        </div>
+      </article>
+    `).join('');
+    countEl.textContent = restaurants.length;
+  }
+
+  const filterState = { scenario: 'all', cuisine: 'all' };
+
+  document.querySelectorAll('.pill').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const type = btn.dataset.filter;
+      const value = btn.dataset.value;
+      filterState[type] = value;
+
+      document.querySelectorAll(`.pill[data-filter="${type}"]`).forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      applyFilter();
+    });
+  });
+
+  function applyFilter() {
+    const cards = document.querySelectorAll('.card');
+    let visible = 0;
+    cards.forEach(card => {
+      const matchScenario = filterState.scenario === 'all' || card.dataset.scenario === filterState.scenario;
+      const matchCuisine = filterState.cuisine === 'all' || card.dataset.cuisine === filterState.cuisine;
+      if (matchScenario && matchCuisine) {
+        card.classList.remove('card-hidden');
+        visible++;
+      } else {
+        card.classList.add('card-hidden');
+      }
+    });
+    countEl.textContent = visible;
+
+    const existingEmpty = grid.querySelector('.empty');
+    if (existingEmpty) existingEmpty.remove();
+    if (visible === 0) {
+      const empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '此組合下沒有店家——試試其他篩選';
+      grid.appendChild(empty);
+    }
+  }
+
+  loadData();
+</script>
+
+</body>
+</html>
