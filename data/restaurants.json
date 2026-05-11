@@ -24,9 +24,59 @@
       "address": "桃園市中壢區大仁二街 27 號",
       "mapUrl": "https://maps.app.goo.gl/f9zco5ufQBX6NbrR8",
       "alert": "講者吃素時的首選；無法訂位，建議避開尖峰時段或先確認候位狀況",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://vocus.cc/article/6788ce22fd89780001a18e85",
+          "title": "肉食族也能開心吃的中壢中原大學香知有素蔬食餐廳",
+          "source": "vocus",
+          "date": "2025-01-16",
+          "why_picked": "字數約 3500、地址正確（大仁二街 27 號）、無業配字樣、菜色描述細"
+        },
+        {
+          "url": "https://fgblog.fashionguide.com.tw/3398/posts/447751",
+          "title": "中壢素食推薦-中原大學香知有素蔬食餐廳",
+          "source": "fashionguide",
+          "date": "2025-01-16",
+          "why_picked": "字數約 3500、地址正確、文內無業配字樣（但分類含廠商邀稿標籤，保留供參考）"
+        },
+        {
+          "url": "https://www.walkerland.com.tw/article/view/358772",
+          "title": "中壢蔬食輕食香知有素餐廳，中原大學好吃超值素食拉麵",
+          "source": "WalkerLand 窩客島",
+          "date": "2023-05-11",
+          "why_picked": "字數約 3500、菜色描述完整；但寫舊址（弘揚路 70 號，2023→2025 間已遷至大仁二街），標 low_priority",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "泡菜豆乳拉麵（燕麥奶湯底、附炒金針菇／木耳／玉米／花椰菜／海苔／豆包）",
+          "藍帶D排（店家自製，內包起司與素火腿）",
+          "醬燒菇菇石鍋拌飯",
+          "日式出揚豆腐",
+          "沙嗲杏鮑菇串"
+        ],
+        "price_range": "150-250 元 / 人（拉麵類免費加湯加麵附飲料；學生證折 10 元）",
+        "menu_links": [],
+        "menu_note": "外送平台與粉專搜尋未命中；菜單以食記文中所述為準。實體店有印製菜單立牌。"
+      },
+      "images": [
+        {
+          "url": "assets/images/01_env_01.jpg",
+          "type": "環境",
+          "source": "https://vocus.cc/article/6788ce22fd89780001a18e85 (原圖：images.vocus.cc/92308b29-...)",
+          "caption": "店內用餐區，淺綠色牆面與店招牌",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/01_dish_01.jpg",
+          "type": "餐點",
+          "source": "https://vocus.cc/article/6788ce22fd89780001a18e85 (原圖：images.vocus.cc/9b21731f-...)",
+          "caption": "泡菜豆乳拉麵（燕麥奶湯底）",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "02",
@@ -44,8 +94,35 @@
       "mapUrl": "https://maps.app.goo.gl/HVks24TyqPrrCqPQA",
       "alert": "氣氛偏熱鬧、學生客群多，適合輕鬆場合而非極正式接待",
       "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "menu": {
+        "signatures": [
+          "原味鍋燒（雞 160／豬 160／牛 170／羊 170／海鮮 170）",
+          "沙茶鍋燒／清膳鍋燒／麻油鍋燒",
+          "蕃茄鍋燒／酸辣鍋燒／泡菜鍋燒",
+          "牛奶鍋燒／牛奶起士鍋燒／麻辣牛奶鍋燒",
+          "椰香奶汁鍋燒／咖哩鍋燒／素食專區鍋燒"
+        ],
+        "price_range": "150-220 元 / 人（鍋燒 160-200 元、加點主食 15 元、自助吧搭配 100 元青菜豆腐鍋）",
+        "menu_links": [],
+        "menu_note": "個人鍋台台式小火鍋專賣；外帶 9 折、外送平台另計；菜單從 Google Maps 照片整理"
+      },
+      "images": [
+        {
+          "url": "assets/images/02_env_01.jpg",
+          "type": "store_exterior",
+          "source": "Google Maps photos (place_id: ChIJA2bxJj0jaDQRP2IAsg4P22U)",
+          "caption": "店面外觀，橘黃色「八鍋燒」招牌與騎樓機車停放區（夜景）",
+          "license_status": "playwright_captured"
+        },
+        {
+          "url": "assets/images/02_dish_01.jpg",
+          "type": "store_interior",
+          "source": "Google Maps photos (place_id: ChIJA2bxJj0jaDQRP2IAsg4P22U)",
+          "caption": "店內個人鍋台座位，大理石桌面配內嵌瓦斯爐",
+          "license_status": "playwright_captured"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "03",
@@ -62,9 +139,48 @@
       "address": "桃園市中壢區實踐路 225-27 號",
       "mapUrl": "https://maps.app.goo.gl/nu7euVVxDoKEDcPt5",
       "alert": "營業時間較分段（週二僅午、週四僅晚），建議先電話確認 03-468-1258",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://www.instagram.com/kouwei_restaurant/",
+          "title": "口味 kǒuwèi 創意料理 官方 Instagram",
+          "source": "Instagram",
+          "date": "",
+          "why_picked": "無部落格食記命中；官方 IG 為僅有可參考來源，菜色照片豐富",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "個人套餐（主菜＋配菜＋湯品）",
+          "芝麻醬豬肉片飯",
+          "創意融合料理（川／粵／客家／台式）"
+        ],
+        "price_range": "150-300 元 / 人（個人套餐估算）",
+        "menu_links": [
+          {
+            "url": "https://www.instagram.com/kouwei_restaurant/",
+            "type": "Instagram"
+          }
+        ],
+        "menu_note": "2024 年 9/13 試營運；融合川／粵／客家／台式創意菜；菜單細節以 IG 與實際店家為準"
+      },
+      "images": [
+        {
+          "url": "assets/images/03_env_01.jpg",
+          "type": "store_exterior",
+          "source": "Google Maps photos (place_id: ChIJC54V6lAjaDQRFCaOTPuSmLs)",
+          "caption": "店面外觀，黑色「口味 創意料理」招牌與紅色 9/13 試營運布條",
+          "license_status": "playwright_captured"
+        },
+        {
+          "url": "assets/images/03_dish_01.jpg",
+          "type": "dish",
+          "source": "Google Maps photos (place_id: ChIJC54V6lAjaDQRFCaOTPuSmLs)",
+          "caption": "個人套餐：芝麻醬豬肉片飯，配泡菜、蘿蔔、豆芽小菜與湯品",
+          "license_status": "playwright_captured"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "04",
@@ -81,9 +197,51 @@
       "address": "桃園市中壢區大仁二街 18-6 號",
       "mapUrl": "https://maps.app.goo.gl/VPQeFxz4wiMFSESb9",
       "alert": "寒暑假會休息（跟學生一起放假），暑假前後務必先確認",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://vivawei.tw/piggy-out-club/",
+          "title": "桃園中壢美食｜『潘許先生 無心飲控俱樂部』中原夜市美食～全台獨家肉抱漢堡～重新定義台式漢堡！",
+          "source": "瑋瑋＊美食萬歲",
+          "date": "2025-05-22",
+          "why_picked": "字數約 2800、地址正確（大仁二街 18-6 號）、無業配字樣、菜色照片完整含菜單"
+        },
+        {
+          "url": "https://wensblog.tw/zhongli-mrpunchpiggyoutclub/",
+          "title": "桃園中壢。潘許先生無心飲控俱樂部，獨家肉抱油飯，讓你重新定義台式漢堡的概念",
+          "source": "雯雯的玩樂地圖",
+          "date": "2024-08-20",
+          "why_picked": "字數約 1200、地址一致、無業配，菜色描述清楚"
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "肉抱油飯全家福（台產絞肉包裹油飯，內含起司、香腸、泡菜、蛋）",
+          "鰹魚蒜香涼麵",
+          "雞白四神湯",
+          "滷蘿蔔（招牌小菜）",
+          "鹹奶蓋麥茶"
+        ],
+        "price_range": "150-250 元 / 人（食記實測單品 80-180 元，套餐人均約 200 元）",
+        "menu_links": [],
+        "menu_note": "外送平台未命中；菜單以食記文中所述為準，實體店有菜單立牌"
+      },
+      "images": [
+        {
+          "url": "assets/images/04_env_01.jpg",
+          "type": "store_interior",
+          "source": "https://vivawei.tw/piggy-out-club/ (原圖：vivawei.tw/wp-content/uploads/3-301.jpg)",
+          "caption": "店內用餐區，橘色牆面與蒂芬妮綠木椅，整體文青風格",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/04_dish_01.jpg",
+          "type": "dish",
+          "source": "https://vivawei.tw/piggy-out-club/ (原圖：vivawei.tw/wp-content/uploads/25-122.jpg)",
+          "caption": "招牌肉抱漢堡特寫（油飯外殼包裹起司、香腸、泡菜）",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "05",
@@ -100,9 +258,58 @@
       "address": "桃園市中壢區大仁街 51 號 1F",
       "mapUrl": "https://maps.app.goo.gl/uKwKDMEMZPg4QYcAA",
       "alert": "油炸物略偏鹹(評論常見回饋)；週三、四公休須留意",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://firebird0616.pixnet.net/blog/post/404425627",
+          "title": "[桃園-中壢-中原大學] Doner Box - Döner&Pizza — 不同風格的德式批薩（德國烤餅）",
+          "source": "爆肝工程師之奇幻旅程",
+          "date": "2019-12-26",
+          "why_picked": "字數約 1200、地址正確（大仁街 51 號）、無業配，介紹德式與義式披薩差異及實拍店面"
+        },
+        {
+          "url": "https://cythia.net/69227",
+          "title": "桃園中壢美食 — Döner&Pizza — 比臉大的口袋餅只要 80 元",
+          "source": "民宿女王芽月",
+          "date": "2020-04-02",
+          "why_picked": "字數約 1800、地址一致、無業配，含菜單與價位細節（80-160 元）"
+        },
+        {
+          "url": "https://bifat0312.pixnet.net/blog/post/15095771",
+          "title": "桃園中原夜市 — 德國土耳其異國風味 PIZZA／比臉還大的改良沙威瑪",
+          "source": "吃霏寶寶的部落格",
+          "date": "2020-07-03",
+          "why_picked": "字數約 1800、地址一致、無業配，補充土耳其紅茶等飲品資訊"
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "牛 K 吧德式批薩（白醬方形批薩，肉量厚實）",
+          "牛肉 K 吧（比臉大的口袋餅）",
+          "雞肉 K 吧",
+          "牛肉 K 吧薯條",
+          "土耳其紅茶／土耳其奶茶／土耳其布丁"
+        ],
+        "price_range": "80-180 元 / 人（口袋餅 80 元起、批薩 160-180 元）",
+        "menu_links": [],
+        "menu_note": "外送平台未命中；菜單以食記文中所述為準（白醬德式 vs 紅醬義式）"
+      },
+      "images": [
+        {
+          "url": "assets/images/05_env_01.jpg",
+          "type": "store_exterior",
+          "source": "https://firebird0616.pixnet.net/blog/post/404425627 (原圖：pic.pimg.tw/firebird0616/1577289717-4166936962.jpg)",
+          "caption": "店面外觀，藍色 DÖNER BOX 招牌與戶外野餐桌",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/05_dish_01.jpg",
+          "type": "dish",
+          "source": "https://firebird0616.pixnet.net/blog/post/404425627 (原圖：pic.pimg.tw/firebird0616/1577289718-3534185653.jpg)",
+          "caption": "牛 K 吧德式批薩（方形、白醬、厚切牛肉）",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "06",
@@ -119,9 +326,53 @@
       "address": "桃園市中壢區實踐路 34 號",
       "mapUrl": "https://maps.app.goo.gl/fcbUn8EUsuzN47qC9",
       "alert": "湯頭略甜（部分評論反映）；週末公休，週五僅午餐",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://bjsmile.tw/phowild/",
+          "title": "【Pho Wild 越式生牛肉河粉】道地生牛肉河粉＋酥脆越式法國麵包，一口嚐盡越南風味",
+          "source": "紫色微笑 Ben Jean",
+          "date": "2025-02-06",
+          "why_picked": "連鎖品牌（中壢店無食記）；本篇為宜蘭羅東本店，菜單與品項一致，可作為招牌菜與用餐體驗參考",
+          "low_priority": true
+        },
+        {
+          "url": "https://safood.tw/phowild",
+          "title": "Pho Wild 美村店，台中越南河粉新選擇",
+          "source": "剎有其食",
+          "date": "2025-02-13",
+          "why_picked": "連鎖品牌（中壢店無食記）；台中美村店食記，明確列出價位（生牛肉河粉 140 元）與菜色",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "生牛肉河粉（連鎖招牌，現切生牛肉淋熱湯）",
+          "越野牛肉河粉（生牛肉+燉牛肉+牛肉丸）",
+          "越式法國麵包（黑蜜豬麵包等）",
+          "乾米線",
+          "炸春捲／炸豆皮／炸雞翅"
+        ],
+        "price_range": "120-200 元 / 人（河粉 140-190 元、法國麵包 120-150 元）",
+        "menu_links": [],
+        "menu_note": "中壢實踐路店為新分店，無在地食記；菜單參照連鎖宜蘭/台中分店；現金支付"
+      },
+      "images": [
+        {
+          "url": "assets/images/06_env_01.jpg",
+          "type": "store_exterior",
+          "source": "Google Maps photos (place_id: ChIJ2TiRgE0jaDQRVq13918Zd-Q)",
+          "caption": "中壢實踐路店外觀，藍白「Phở Wild」招牌與騎樓",
+          "license_status": "playwright_captured"
+        },
+        {
+          "url": "assets/images/06_dish_01.jpg",
+          "type": "dish",
+          "source": "Google Maps photos (place_id: ChIJ2TiRgE0jaDQRVq13918Zd-Q)",
+          "caption": "生牛肉河粉，藍邊大碗盛裝、現切生牛肉淋熱湯與炸春捲拼盤",
+          "license_status": "playwright_captured"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "07",
@@ -138,13 +389,56 @@
       "address": "桃園市中壢區大仁五街 30 號",
       "mapUrl": "https://maps.app.goo.gl/hdKEBjKC6QGQcRpM9",
       "alert": "只開到 16:00，週五、六公休；輕鬆場合適用",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://duck303088.pixnet.net/blog/post/573723176",
+          "title": "中壢美食／中原大學早午餐【豪秋吐司 HowChou】桃園好吃手作漢堡排吐司專賣店",
+          "source": "小紫吃喝玩樂．享食煮藝",
+          "date": "2023-08-23",
+          "why_picked": "字數約 4500、地址正確（大仁五街 30 號）、無業配，含價格 69-173 元、菜單拍攝完整"
+        },
+        {
+          "url": "https://www.viviyu.com/archives/27008",
+          "title": "[中壢美食] 豪秋吐司｜中原商圈學生的最愛～平價超大野獸三明治",
+          "source": "VIVIYU 小世界",
+          "date": "2019-06-30",
+          "why_picked": "字數約 1850、地址一致、無業配，含野獸三明治系列價位（125-155 元）",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "炸漢堡排吐司（招牌，外脆內多汁）",
+          "野獸三明治（多種內餡選擇，份量大）",
+          "現煎漢堡肉吐司（5 盎司自製手作肉排）",
+          "花生醬培根漢堡肉吐司",
+          "冰淇淋雪藏紅茶"
+        ],
+        "price_range": "69-173 元 / 人（單品 69-155 元、套餐升級加價）",
+        "menu_links": [],
+        "menu_note": "9:00-16:00 營業，週五公休；菜單以食記文中所述為準"
+      },
+      "images": [
+        {
+          "url": "assets/images/07_env_01.jpg",
+          "type": "store_interior",
+          "source": "https://duck303088.pixnet.net/blog/post/573723176 (原圖：pic.pimg.tw/duck303088/1692768839-3820794395-g_n.jpg)",
+          "caption": "店內貨櫃工業風裝潢，紅色貨櫃牆與黑色吊燈",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/07_dish_01.jpg",
+          "type": "dish",
+          "source": "https://duck303088.pixnet.net/blog/post/573723176 (原圖：pic.pimg.tw/duck303088/1692768847-3773006519-g_n.jpg)",
+          "caption": "炸漢堡排吐司，外酥內厚實的漢堡排切面",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "08",
-      "name": "澗水灣餐酒館",
+      "name": "澗水瀾餐酒館",
       "cuisine": "中式古典裝潢／西式餐點",
       "scenario": "dinner",
       "cuisineTag": "western",
@@ -157,9 +451,52 @@
       "address": "桃園市中壢區實踐路 225-28 號",
       "mapUrl": "https://maps.app.goo.gl/XQMd33uBTmbqYoFRA",
       "alert": "只開晚上；部分評論提到口味偏鹹",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://www.popdaily.com.tw/forum/food/1439005",
+          "title": "桃園｜中壢｜居然有 1 開頭的餐點！中原平價餐酒館｜澗水瀾餐酒館",
+          "source": "PopDaily 波波黛莉",
+          "date": "2023-07",
+          "why_picked": "字數約 1200、地址正確（實踐路 225-28 號）、無業配，含人氣餐點價格"
+        },
+        {
+          "url": "https://www.ptt.cc/bbs/ChungLi/M.1521863760.A.52A.html",
+          "title": "[食記] 中壢。澗水瀾餐酒館",
+          "source": "PTT ChungLi 看板",
+          "date": "2018-03-24",
+          "why_picked": "字數約 850、地址一致、無業配，描述用餐體驗與兩人花費約 534 元",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "濃情鴨胸寬麵（招牌人氣冠軍）",
+          "黑鑽石燉飯（黑松露野菇）",
+          "瑞典手工肉丸寬麵",
+          "地中海墨魚麵",
+          "馬鈴薯巧達濃湯（套餐附）"
+        ],
+        "price_range": "150-250 元 / 人（主餐 138-208 元、調酒 150-220 元）",
+        "menu_links": [],
+        "menu_note": "原名「好吧 GOOD BAR」，後更名「澗水瀾」；原 _workdoc 寫作「澗水灣」於 2026-05-11 校正為「澗水瀾」；17:00 開始營業到凌晨，深夜外送至 02:00"
+      },
+      "images": [
+        {
+          "url": "assets/images/08_env_01.jpg",
+          "type": "multiple_dishes",
+          "source": "https://www.popdaily.com.tw/forum/food/1439005 (原圖：popdaily.com.tw/shaper/u/202307/37cafdf7-...jpeg)",
+          "caption": "桌面用餐畫面，黑盤盛裝寬麵與燉飯，搭配大蒜麵包",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/08_dish_01.jpg",
+          "type": "dish",
+          "source": "https://www.popdaily.com.tw/forum/food/1439005 (原圖：popdaily.com.tw/shaper/u/202307/bfc9663e-...jpeg)",
+          "caption": "濃情鴨胸寬麵，蛋黃醬淋面、培根與寬麵組合",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "09",
@@ -173,12 +510,55 @@
       "ratingCount": "297",
       "hours": "週日~五 17:00–21:00｜週六休",
       "reservation": "—",
-      "address": "桃園市中壢區實踐路 223 號 2 樓",
+      "address": "桃園市中壢區實踐路 221 號 2 樓",
       "mapUrl": "https://maps.app.goo.gl/bcfHbgcPPo9KqgE38",
       "alert": "入口在二樓（從右手邊樓梯上），週六公休",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://anneclaire1202.pixnet.net/blog/post/215526297",
+          "title": "超香超好吃的副食！還可以免費一直加飯 ● 春潮商社 Afloat 店",
+          "source": "freedom_貪吃鬼 life",
+          "date": "2019-06-24",
+          "why_picked": "字數約 850、地址正確（實踐路 221 號 2F／全家樓上）、無業配，含 5 種鍋物菜單與雞油拌飯細節"
+        },
+        {
+          "url": "https://www.popdaily.com.tw/forum/food/1206942",
+          "title": "中壢美食推薦 中原夜市必吃美食餐廳 春潮商社 濃郁🐔白湯火鍋",
+          "source": "PopDaily 波波黛莉",
+          "date": "2020-01-01",
+          "why_picked": "字數約 450、地址一致、無業配，含營業時間與雞白湯鍋 140 元細節"
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "濃厚人生豚骨鍋（NT$170）",
+          "五臟六腑保養鍋（NT$170）",
+          "返璞歸真菌菇鍋（NT$140）",
+          "雞油拌飯／滷肉飯（可免費加飯）",
+          "雞白湯火鍋"
+        ],
+        "price_range": "140-200 元 / 人（鍋物 140-170 元、白飯與茶水自助續加）",
+        "menu_links": [],
+        "menu_note": "店在二樓（全家便利商店樓上），原 _workdoc 寫作 223 號，食記提及 221 號 2F，皆為同棟入口附近；老闆夫婦親切，料多實在"
+      },
+      "images": [
+        {
+          "url": "assets/images/09_env_01.jpg",
+          "type": "store_exterior",
+          "source": "https://www.popdaily.com.tw/forum/food/1206942 (原圖：static.popdaily.com.tw/u/202201/41096fb1-...jpeg)",
+          "caption": "店面外觀，二樓「春潮商社 HIGH TIDE」招牌與樓梯入口（夜景）",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/09_dish_01.jpg",
+          "type": "dish",
+          "source": "https://anneclaire1202.pixnet.net/blog/post/215526297 (原圖：pic.pimg.tw/anneclaire1202/1559463502-2983344186_l.jpg)",
+          "caption": "雞油拌飯與滷肉飯（可免費續加），三色花瓷碗盛裝",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false,
+      "address_note": "原 _workdoc 寫 223 號，於 2026-05-11 依多篇食記校正為 221 號"
     },
     {
       "num": "10",
@@ -195,9 +575,52 @@
       "address": "桃園市中壢區三和三街 18 號",
       "mapUrl": "https://maps.app.goo.gl/uSTtyiShKCMBeuoC7",
       "alert": "座位少（10 人以下），人多時建議分流；平日下午 15:00 才開",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://rorolion29.pixnet.net/blog/post/360138288",
+          "title": "【桃園•中原】Nimes 尼姆｜巷內溫馨小餐廳｜高 CP 值義大利麵",
+          "source": "I'm Rosa",
+          "date": "2020-09-16",
+          "why_picked": "字數約 1200、地址正確（三和三街 18 號）、無業配，含義大利麵價位（30-150 元）"
+        },
+        {
+          "url": "https://www.fonfood.com/store/560756",
+          "title": "Nimes 尼姆 Pasta 複合式餐飲：中原夜市巷弄隱藏美食",
+          "source": "FonFood",
+          "date": "2014-09",
+          "why_picked": "字數約 1200、地址一致、無業配，含菜單與最低消費 80 元細節",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "奶油干貝義大利麵",
+          "番茄肉醬義大利麵",
+          "青醬咖哩雞義大利麵",
+          "奶油總匯燉飯",
+          "玉米濃湯／番茄濃湯（套餐升級附）"
+        ],
+        "price_range": "100-180 元 / 人（義大利麵 130-170 元、最低消費 80 元）",
+        "menu_links": [],
+        "menu_note": "鄉村風格小店，鋪滿泰迪熊娃娃；老闆親切，常有打卡送湯／甜茶等優惠"
+      },
+      "images": [
+        {
+          "url": "assets/images/10_env_01.jpg",
+          "type": "store_exterior",
+          "source": "https://rorolion29.pixnet.net/blog/post/360138288 (原圖：pic.pimg.tw/rorolion29/1600197687-2472649646-g_n.jpg)",
+          "caption": "店面外觀，木質牆面與紅色升級套餐布條，門口擺小桌椅",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/10_dish_01.jpg",
+          "type": "dish",
+          "source": "https://rorolion29.pixnet.net/blog/post/360138288 (原圖：pic.pimg.tw/rorolion29/1600243392-4289608995-g_n.jpg)",
+          "caption": "奶油干貝義大利麵與番茄肉醬麵，搭配玉米濃湯與小泰迪熊裝飾",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "11",
@@ -214,13 +637,55 @@
       "address": "桃園市中壢區大仁二街 13 號",
       "mapUrl": "https://maps.app.goo.gl/1sDwFvhUoq2w587w7",
       "alert": "輕鬆場合好選擇；接待嚴肅長輩或外賓需斟酌氣氛",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://travelwithlinlin.com/aniki-burger/",
+          "title": "【 桃園中壢美食 】Aniki Burger 阿尼基美式餐廳-中壢店｜中原大學旁 10 年美式餐廳",
+          "source": "Travel with Lin Lin",
+          "date": "近期",
+          "why_picked": "字數約 1800、地址正確（大仁二街 13 號）、無業配，含具體價位（199-269 元）與十年老店重新裝潢介紹"
+        },
+        {
+          "url": "https://www.viviyu.com/archives/40635",
+          "title": "[中壢美食] Aniki Burger 阿尼基美式餐廳．中壢店｜中原商圈附近大哥的漢堡店～復古童玩空間",
+          "source": "VIVIYU 小世界",
+          "date": "2021-12-20",
+          "why_picked": "字數約 1200、地址一致、無業配，描述復古童玩裝潢與寵物友善"
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "爆漿酥炸牛肉堡（招牌，NT$259）",
+          "費茲海鮮細扁麵（NT$269）",
+          "阿尼基香辣雞翅（六支 NT$199）",
+          "超級三層超飽嗝牛肉漢堡",
+          "奶油培根義大利麵"
+        ],
+        "price_range": "199-300 元 / 人（漢堡 199-259 元、義大利麵 269 元）",
+        "menu_links": [],
+        "menu_note": "2014 年開業十年，近期完成復古主題裝潢；寵物友善，店內有彈珠台與大電視"
+      },
+      "images": [
+        {
+          "url": "assets/images/11_env_01.jpg",
+          "type": "store_exterior",
+          "source": "https://www.viviyu.com/archives/40635 (原圖：farm66.static.flickr.com/65535/51738850706_2ca4fb0de3_o.jpg)",
+          "caption": "店面外觀，大型 Aniki 招牌與藍色木門入口",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/11_dish_01.jpg",
+          "type": "dish",
+          "source": "https://www.viviyu.com/archives/40635 (原圖：farm66.static.flickr.com/65535/51739489749_9d5464acfc_o.jpg)",
+          "caption": "招牌爆漿酥炸牛肉堡，奶醬與起司絲淋面",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "12",
-      "name": "甴 咖啡",
+      "name": "甯咖啡 Ning Cafe",
       "cuisine": "自家烘焙咖啡",
       "scenario": "cafe",
       "cuisineTag": "cafe",
@@ -234,8 +699,33 @@
       "mapUrl": "https://maps.app.goo.gl/9gYdMg4ZKRQjDz4r9",
       "alert": "演講後續攤聊天的好地點；店休時間請見店家粉專",
       "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "menu": {
+        "signatures": [
+          "手沖咖啡（衣索比亞、巴西、藝伎等多款產區單品）",
+          "義式咖啡（Espresso、Cappuccino、Cafe Latte 等）",
+          "自家烘焙咖啡豆（店內可見烘豆機與生豆袋）"
+        ],
+        "price_range": "100-200 元 / 人（咖啡飲品估算）",
+        "menu_links": [],
+        "menu_note": "自家烘焙咖啡館；招牌與外帶杯標示「Ning Cafe／甯咖啡 COFFEE ROASTER」。原 _workdoc 寫作「甴 咖啡」於 2026-05-11 校正為「甯咖啡」"
+      },
+      "images": [
+        {
+          "url": "assets/images/12_env_01.jpg",
+          "type": "store_exterior",
+          "source": "Google Maps photos (place_id: ChIJ_7jRY5QjaDQRRKy4vDEXHP0)",
+          "caption": "店面外觀，紅色外牆與「Ning Cafe」哥德字體招牌，落地窗印滿咖啡品項",
+          "license_status": "playwright_captured"
+        },
+        {
+          "url": "assets/images/12_dish_01.jpg",
+          "type": "store_interior",
+          "source": "Google Maps photos (place_id: ChIJ_7jRY5QjaDQRRKy4vDEXHP0)",
+          "caption": "店內烘豆設備區，紅色烘豆機與生豆袋陳列",
+          "license_status": "playwright_captured"
+        }
+      ],
+      "needs_playwright": false
     },
     {
       "num": "13",
@@ -252,9 +742,52 @@
       "address": "桃園市中壢區大仁二街 18-8 號",
       "mapUrl": "https://maps.app.goo.gl/D1KCrEvsg3rt9pLH6",
       "alert": "評論數較少但實際體驗評價高；想點牛肉麵或簡餐直接跟老闆娘問",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://www.instagram.com/earnest_kitchen/",
+          "title": "Earnest Kitchen 歐內斯特廚房 官方 Instagram",
+          "source": "Instagram",
+          "date": "",
+          "why_picked": "無部落格食記命中；官方 IG 為僅有來源，菜色照片豐富",
+          "low_priority": true
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "牛肉麵（奕儒老師親自確認；台灣老闆娘自製）",
+          "正宗西非料理 NT$350（選湯底 Egusi／Ogbono／Okra／蔬菜燉菜＋選主食＋選肉）",
+          "西非風味餐 NT$140（紅醬／咖哩醬＋雞／豬排／牛）",
+          "西非碳烤 Suya NT$150（牛／豬／雞）",
+          "義式料理（紅醬／青醬／白醬義大利麵或燉飯）NT$140",
+          "牛肉湯／胡椒牛雜湯／胡椒雞湯／炸鮭魚飯 NT$120-150"
+        ],
+        "price_range": "140-350 元 / 人（西非風味餐 140 元、義式 140 元、正宗西非料理 350 元、Suya 拼盤 350 元）",
+        "menu_links": [
+          {
+            "url": "https://www.instagram.com/earnest_kitchen/",
+            "type": "Instagram"
+          }
+        ],
+        "menu_note": "西非主廚（奈及利亞 Ernest）與台灣老闆娘合營；菜單同時供應西非料理與台式湯品（包含老師推薦的牛肉麵／牛肉湯）；UberEats 於 2025-11 下架；菜色與價位整理自店內實體菜單照"
+      },
+      "images": [
+        {
+          "url": "assets/images/13_env_01.jpg",
+          "type": "store_exterior",
+          "source": "Google Maps photos (place_id: ChIJIfYlysgZaDQRbs6-ZqyLrmY)",
+          "caption": "店面外觀，綠色「歐內斯特廚房 Earnest Kitchen」招牌與奈及利亞國徽，紅色歡迎腳踏墊",
+          "license_status": "playwright_captured"
+        },
+        {
+          "url": "assets/images/13_dish_01.jpg",
+          "type": "dish",
+          "source": "Google Maps photos (place_id: ChIJIfYlysgZaDQRbs6-ZqyLrmY)",
+          "caption": "義式料理菜單（紅醬／青醬／白醬義大利麵或燉飯，NT$140 起，含選肉）",
+          "license_status": "playwright_captured"
+        }
+      ],
+      "needs_playwright": false,
+      "extra_note": "老闆娘是台灣人，牛肉麵很好吃，也有不少簡餐選項（這是奕儒老師親自確認的關鍵情報，務必保留在最終 HTML 裡）"
     },
     {
       "num": "14",
@@ -271,9 +804,51 @@
       "address": "桃園市中壢區大仁三街 2-1 號",
       "mapUrl": "https://maps.app.goo.gl/LBtSdcwiVmD5hYox7",
       "alert": "評分 4.0 但系上桌菜常去；木瓜沙拉等部分品項評價兩極，點菜可避開",
-      "food_blogs": [],
-      "menu": { "signatures": [], "price_range": "", "menu_links": [] },
-      "images": []
+      "food_blogs": [
+        {
+          "url": "https://playdebate.com/%E6%B3%B0%E7%BE%8E%E5%91%B3%E4%B8%AD%E5%8E%9F%E5%BA%97/",
+          "title": "【桃園中壢美食】泰美味中原店｜高 CP 值的泰式料理",
+          "source": "豆哥の職能食旅圖鑑",
+          "date": "2024-11-09",
+          "why_picked": "字數約 2800、地址正確（大仁三街 2-1 號）、無業配，含 10 道菜色細節與人均 200 元描述"
+        },
+        {
+          "url": "https://wandy8575.pixnet.net/blog/post/221477955",
+          "title": "【桃園】中壢 — 泰美味 人均不到 200 就能享用滿滿一桌泰式料理",
+          "source": "W&Y の兩個世界",
+          "date": "2022-09-05",
+          "why_picked": "字數約 1200、地址一致、無業配，作者七年內超過 15 次回訪，含具體價位（NT$99-149）"
+        }
+      ],
+      "menu": {
+        "signatures": [
+          "椒麻雞（招牌，外酥內嫩）",
+          "月亮蝦餅",
+          "打拋豬",
+          "泰式蝦仁拌豆腐",
+          "綠椰汁雞肉／蝦醬高麗菜"
+        ],
+        "price_range": "150-220 元 / 人（單品 99-149 元、人均約 200 元）",
+        "menu_links": [],
+        "menu_note": "中原大學周邊老牌泰式料理，融合台灣口味；地中海風裝潢，五人以上可訂位"
+      },
+      "images": [
+        {
+          "url": "assets/images/14_env_01.jpg",
+          "type": "store_interior",
+          "source": "https://playdebate.com/泰美味中原店/ (原圖：playdebate.com/wp-content/uploads/2024/11/LINE_ALBUM_20241115_241115_58-1024x576.jpg)",
+          "caption": "店內用餐區，地中海風藍色舵輪與白牆",
+          "license_status": "blog_extracted"
+        },
+        {
+          "url": "assets/images/14_dish_01.jpg",
+          "type": "dish",
+          "source": "https://playdebate.com/泰美味中原店/ (原圖：playdebate.com/wp-content/uploads/2024/11/LINE_ALBUM_20241115_241115_50-1024x576.jpg)",
+          "caption": "招牌椒麻雞，金黃酥脆外皮搭香菜",
+          "license_status": "blog_extracted"
+        }
+      ],
+      "needs_playwright": false
     }
   ]
 }
